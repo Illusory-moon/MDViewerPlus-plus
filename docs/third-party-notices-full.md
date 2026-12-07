@@ -4,96 +4,98 @@ This Full build bundles the packages listed below. Full license texts follow the
 
 | Package | Version | Source | License | Package checksum | Edition |
 |---|---|---|---|---|---|
-| @braintree/sanitize-url | 7.1.2 | git+https://github.com/braintree/sanitize-url.git | MIT | not recorded | Full |
-| @codemirror/autocomplete | 6.20.4 | git+https://code.haverbeke.berlin/codemirror/autocomplete.git | MIT | not recorded | Full |
-| @codemirror/commands | 6.11.2 | git+https://code.haverbeke.berlin/codemirror/commands.git | MIT | not recorded | Full |
-| @codemirror/lang-css | 6.3.1 | https://github.com/codemirror/lang-css.git | MIT | not recorded | Full |
-| @codemirror/lang-html | 6.4.12 | git+https://code.haverbeke.berlin/codemirror/lang-html.git | MIT | not recorded | Full |
-| @codemirror/lang-javascript | 6.2.5 | git+https://github.com/codemirror/lang-javascript.git | MIT | not recorded | Full |
-| @codemirror/lang-markdown | 6.5.3 | git+https://code.haverbeke.berlin/codemirror/lang-markdown.git | MIT | not recorded | Full |
-| @codemirror/language | 6.13.1 | git+https://code.haverbeke.berlin/codemirror/language.git | MIT | not recorded | Full |
-| @codemirror/search | 6.7.3 | git+https://code.haverbeke.berlin/codemirror/search.git | MIT | not recorded | Full |
-| @codemirror/state | 6.7.6 | git+https://code.haverbeke.berlin/codemirror/state.git | MIT | not recorded | Full |
-| @codemirror/streamparser | 6.0.0 | git+https://code.haverbeke.berlin/codemirror/streamparser.git | MIT | not recorded | Full |
-| @codemirror/view | 6.44.2 | git+https://code.haverbeke.berlin/codemirror/view.git | MIT | not recorded | Full |
-| @iconify/utils | 3.1.8 | https://github.com/iconify/iconify.git | MIT | not recorded | Full |
-| @lezer/common | 1.5.7 | git+https://code.haverbeke.berlin/lezer/common.git | MIT | not recorded | Full |
-| @lezer/css | 1.3.9 | git+https://code.haverbeke.berlin/lezer/css.git | MIT | not recorded | Full |
-| @lezer/highlight | 1.2.5 | git+https://code.haverbeke.berlin/lezer/highlight.git | MIT | not recorded | Full |
-| @lezer/html | 1.3.13 | https://github.com/lezer-parser/html.git | MIT | not recorded | Full |
-| @lezer/javascript | 1.5.7 | git+https://code.haverbeke.berlin/lezer/javascript.git | MIT | not recorded | Full |
-| @lezer/lr | 1.4.13 | git+https://code.haverbeke.berlin/lezer/lr.git | MIT | not recorded | Full |
-| @lezer/markdown | 1.8.3 | git+https://code.haverbeke.berlin/lezer/markdown.git | MIT | not recorded | Full |
-| @marijn/find-cluster-break | 1.0.4 | git+https://code.haverbeke.berlin/marijn/find-cluster-break.git | MIT | not recorded | Full |
-| @mermaid-js/parser | 1.2.1 | https://github.com/mermaid-js/mermaid.git | MIT | not recorded | Full |
-| @tauri-apps/api | 2.11.1 | git+https://github.com/tauri-apps/tauri.git | Apache-2.0 OR MIT | not recorded | Full |
-| @tauri-apps/plugin-dialog | 2.7.2 | package manifest | MIT OR Apache-2.0 | not recorded | Full |
-| @upsetjs/venn.js | 2.0.0 | https://github.com/upsetjs/venn.js.git | MIT | not recorded | Full |
-| cose-base | 1.0.3 | git+https://github.com/iVis-at-Bilkent/cose-base.git | MIT | not recorded | Full |
-| cose-base | 2.2.0 | git+https://github.com/iVis-at-Bilkent/cose-base.git | MIT | not recorded | Full |
-| crelt | 1.0.7 | git+https://code.haverbeke.berlin/marijn/crelt.git | MIT | not recorded | Full |
-| cytoscape | 3.35.0 | https://github.com/cytoscape/cytoscape.js.git | MIT | not recorded | Full |
-| cytoscape-cose-bilkent | 4.1.0 | https://github.com/cytoscape/cytoscape.js-cose-bilkent.git | MIT | not recorded | Full |
-| cytoscape-fcose | 2.2.0 | https://github.com/iVis-at-Bilkent/cytoscape.js-fcose.git | MIT | not recorded | Full |
-| d3 | 7.9.2 | https://github.com/d3/d3.git | ISC | not recorded | Full |
-| d3-array | 2.12.1 | https://github.com/d3/d3-array.git | BSD-3-Clause | not recorded | Full |
-| d3-array | 3.2.5 | https://github.com/d3/d3-array.git | ISC | not recorded | Full |
-| d3-axis | 3.0.1 | https://github.com/d3/d3-axis.git | ISC | not recorded | Full |
-| d3-brush | 3.0.1 | https://github.com/d3/d3-brush.git | ISC | not recorded | Full |
-| d3-chord | 3.0.2 | https://github.com/d3/d3-chord.git | ISC | not recorded | Full |
-| d3-color | 3.1.1 | https://github.com/d3/d3-color.git | ISC | not recorded | Full |
-| d3-contour | 4.0.3 | https://github.com/d3/d3-contour.git | ISC | not recorded | Full |
-| d3-delaunay | 6.0.6 | https://github.com/d3/d3-delaunay.git | ISC | not recorded | Full |
-| d3-dispatch | 3.0.2 | https://github.com/d3/d3-dispatch.git | ISC | not recorded | Full |
-| d3-drag | 3.0.1 | https://github.com/d3/d3-drag.git | ISC | not recorded | Full |
-| d3-dsv | 3.0.2 | https://github.com/d3/d3-dsv.git | ISC | not recorded | Full |
-| d3-ease | 3.0.2 | https://github.com/d3/d3-ease.git | BSD-3-Clause | not recorded | Full |
-| d3-fetch | 3.0.2 | https://github.com/d3/d3-fetch.git | ISC | not recorded | Full |
-| d3-force | 3.0.1 | https://github.com/d3/d3-force.git | ISC | not recorded | Full |
-| d3-format | 3.1.3 | https://github.com/d3/d3-format.git | ISC | not recorded | Full |
-| d3-geo | 3.1.2 | https://github.com/d3/d3-geo.git | ISC | not recorded | Full |
-| d3-hierarchy | 3.1.3 | https://github.com/d3/d3-hierarchy.git | ISC | not recorded | Full |
-| d3-interpolate | 3.0.2 | https://github.com/d3/d3-interpolate.git | ISC | not recorded | Full |
-| d3-path | 1.0.9 | https://github.com/d3/d3-path.git | BSD-3-Clause | not recorded | Full |
-| d3-path | 3.1.1 | https://github.com/d3/d3-path.git | ISC | not recorded | Full |
-| d3-polygon | 3.0.2 | https://github.com/d3/d3-polygon.git | ISC | not recorded | Full |
-| d3-quadtree | 3.0.2 | https://github.com/d3/d3-quadtree.git | ISC | not recorded | Full |
-| d3-random | 3.0.2 | https://github.com/d3/d3-random.git | ISC | not recorded | Full |
-| d3-sankey | 0.12.3 | https://github.com/d3/d3-sankey.git | BSD-3-Clause | not recorded | Full |
-| d3-scale | 4.0.3 | https://github.com/d3/d3-scale.git | ISC | not recorded | Full |
-| d3-scale-chromatic | 3.1.1 | https://github.com/d3/d3-scale-chromatic.git | ISC | not recorded | Full |
-| d3-selection | 3.0.1 | https://github.com/d3/d3-selection.git | ISC | not recorded | Full |
-| d3-shape | 1.3.7 | https://github.com/d3/d3-shape.git | BSD-3-Clause | not recorded | Full |
-| d3-shape | 3.2.1 | https://github.com/d3/d3-shape.git | ISC | not recorded | Full |
-| d3-time | 3.1.1 | https://github.com/d3/d3-time.git | ISC | not recorded | Full |
-| d3-time-format | 4.1.1 | https://github.com/d3/d3-time-format.git | ISC | not recorded | Full |
-| d3-timer | 3.0.2 | https://github.com/d3/d3-timer.git | ISC | not recorded | Full |
-| d3-transition | 3.0.2 | https://github.com/d3/d3-transition.git | ISC | not recorded | Full |
-| d3-zoom | 3.0.1 | https://github.com/d3/d3-zoom.git | ISC | not recorded | Full |
-| dagre-d3-es | 7.0.14 | git+https://github.com/tbo47/dagre-es.git | MIT | not recorded | Full |
-| dayjs | 1.11.23 | https://github.com/iamkun/dayjs.git | MIT | not recorded | Full |
-| dompurify | 3.4.12 | git://github.com/cure53/DOMPurify.git | (MPL-2.0 OR Apache-2.0) | not recorded | Full |
-| es-toolkit | 1.53.2 | https://github.com/toss/es-toolkit.git | MIT | not recorded | Full |
-| highlight.js | 11.11.1 | git://github.com/highlightjs/highlight.js.git | BSD-3-Clause | not recorded | Full |
-| internmap | 1.0.1 | https://github.com/mbostock/internmap.git | ISC | not recorded | Full |
-| js-yaml | 5.2.3 | package manifest | MIT | not recorded | Full |
-| katex | 0.16.47 | https://github.com/KaTeX/KaTeX.git | MIT | not recorded | Full |
-| katex | 0.19.1 | https://github.com/KaTeX/KaTeX.git | MIT | not recorded | Full |
-| khroma | 2.1.0 | package manifest | UNKNOWN | not recorded | Full |
-| layout-base | 1.0.2 | git+https://github.com/iVis-at-Bilkent/layout-base.git | MIT | not recorded | Full |
-| layout-base | 2.0.1 | git+https://github.com/iVis-at-Bilkent/layout-base.git | MIT | not recorded | Full |
-| lodash-es | 4.18.1 | https://lodash.com/custom-builds | MIT | not recorded | Full |
-| marked | 15.0.12 | git://github.com/markedjs/marked.git | MIT | not recorded | Full |
-| marked | 16.4.2 | git://github.com/markedjs/marked.git | MIT | not recorded | Full |
-| marked-footnote | 1.4.0 | https://github.com/bent10/marked-extensions/tree/main/packages/footnote | MIT | not recorded | Full |
-| mermaid | 11.16.0 | https://github.com/mermaid-js/mermaid | MIT | not recorded | Full |
-| roughjs | 4.6.6 | git+https://github.com/pshihn/rough.git | MIT | not recorded | Full |
-| style-mod | 4.1.5 | git+https://code.haverbeke.berlin/marijn/style-mod.git | MIT | not recorded | Full |
-| stylis | 4.4.0 | https://github.com/thysultan/stylis.js | MIT | not recorded | Full |
-| svg-pan-zoom | 3.6.2 | https://github.com/bumbu/svg-pan-zoom | BSD-2-Clause | not recorded | Full |
-| ts-dedent | 2.3.0 | https://github.com/tamino-martinius/node-ts-dedent.git | MIT | not recorded | Full |
-| uuid | 14.0.3 | https://github.com/uuidjs/uuid.git | MIT | not recorded | Full |
-| w3c-keyname | 2.2.8 | git+https://github.com/marijnh/w3c-keyname.git | MIT | not recorded | Full |
+| @braintree/sanitize-url | 7.1.2 | https://registry.npmjs.org/@braintree/sanitize-url/-/sanitize-url-7.1.2.tgz | MIT | sha1-yiA1sP7+lWqGdv8Maa9z5gX82B8= | Full |
+| @codemirror/autocomplete | 6.20.0 | https://registry.npmjs.org/@codemirror/autocomplete/-/autocomplete-6.20.0.tgz | MIT | sha512-bOwvTOIJcG5FVo5gUUupiwYh8MioPLQ4UcqbcRf7UQ98X90tCa9E1kZ3Z7tqwpZxYyOvh1YTYbmZE9RTfTp5hg== | Full |
+| @codemirror/commands | 6.10.2 | https://registry.npmjs.org/@codemirror/commands/-/commands-6.10.2.tgz | MIT | sha512-vvX1fsih9HledO1c9zdotZYUZnE4xV0m6i3m25s5DIfXofuprk6cRcLUZvSk3CASUbwjQX21tOGbkY2BH8TpnQ== | Full |
+| @codemirror/lang-css | 6.3.1 | https://registry.npmjs.org/@codemirror/lang-css/-/lang-css-6.3.1.tgz | MIT | sha512-kr5fwBGiGtmz6l0LSJIbno9QrifNMUusivHbnA1H6Dmqy4HZFte3UAICix1VuKo0lMPKQr2rqB+0BkKi/S3Ejg== | Full |
+| @codemirror/lang-html | 6.4.11 | https://registry.npmjs.org/@codemirror/lang-html/-/lang-html-6.4.11.tgz | MIT | sha512-9NsXp7Nwp891pQchI7gPdTwBuSuT3K65NGTHWHNJ55HjYcHLllr0rbIZNdOzas9ztc1EUVBlHou85FFZS4BNnw== | Full |
+| @codemirror/lang-javascript | 6.2.4 | https://registry.npmjs.org/@codemirror/lang-javascript/-/lang-javascript-6.2.4.tgz | MIT | sha512-0WVmhp1QOqZ4Rt6GlVGwKJN3KW7Xh4H2q8ZZNGZaP6lRdxXJzmjm4FqvmOojVj6khWJHIb9sp7U/72W7xQgqAA== | Full |
+| @codemirror/lang-markdown | 6.5.0 | https://registry.npmjs.org/@codemirror/lang-markdown/-/lang-markdown-6.5.0.tgz | MIT | sha512-0K40bZ35jpHya6FriukbgaleaqzBLZfOh7HuzqbMxBXkbYMJDxfF39c23xOgxFezR+3G+tR2/Mup+Xk865OMvw== | Full |
+| @codemirror/language | 6.12.1 | https://registry.npmjs.org/@codemirror/language/-/language-6.12.1.tgz | MIT | sha512-Fa6xkSiuGKc8XC8Cn96T+TQHYj4ZZ7RdFmXA3i9xe/3hLHfwPZdM+dqfX0Cp0zQklBKhVD8Yzc8LS45rkqcwpQ== | Full |
+| @codemirror/search | 6.6.0 | https://registry.npmjs.org/@codemirror/search/-/search-6.6.0.tgz | MIT | sha512-koFuNXcDvyyotWcgOnZGmY7LZqEOXZaaxD/j6n18TCLx2/9HieZJ5H6hs1g8FiRxBD0DNfs0nXn17g872RmYdw== | Full |
+| @codemirror/state | 6.5.4 | https://registry.npmjs.org/@codemirror/state/-/state-6.5.4.tgz | MIT | sha512-8y7xqG/hpB53l25CIoit9/ngxdfoG+fx+V3SHBrinnhOtLvKHRyAJJuHzkWrR4YXXLX8eXBsejgAAxHUOdW1yw== | Full |
+| @codemirror/view | 6.39.15 | https://registry.npmjs.org/@codemirror/view/-/view-6.39.15.tgz | MIT | sha512-aCWjgweIIXLBHh7bY6cACvXuyrZ0xGafjQ2VInjp4RM4gMfscK5uESiNdrH0pE+e1lZr2B4ONGsjchl2KsKZzg== | Full |
+| @iconify/utils | 3.1.4 | https://registry.npmjs.org/@iconify/utils/-/utils-3.1.4.tgz | MIT | sha1-BNrQFOjtgLG740H10JAFnqDGBXg= | Full |
+| @lezer/common | 1.5.1 | https://registry.npmjs.org/@lezer/common/-/common-1.5.1.tgz | MIT | sha512-6YRVG9vBkaY7p1IVxL4s44n5nUnaNnGM2/AckNgYOnxTG2kWh1vR8BMxPseWPjRNpb5VtXnMpeYAEAADoRV1Iw== | Full |
+| @lezer/css | 1.3.1 | https://registry.npmjs.org/@lezer/css/-/css-1.3.1.tgz | MIT | sha512-PYAKeUVBo3HFThruRyp/iK91SwiZJnzXh8QzkQlwijB5y+N5iB28+iLk78o2zmKqqV0uolNhCwFqB8LA7b0Svg== | Full |
+| @lezer/highlight | 1.2.3 | https://registry.npmjs.org/@lezer/highlight/-/highlight-1.2.3.tgz | MIT | sha512-qXdH7UqTvGfdVBINrgKhDsVTJTxactNNxLk7+UMwZhU13lMHaOBlJe9Vqp907ya56Y3+ed2tlqzys7jDkTmW0g== | Full |
+| @lezer/html | 1.3.13 | https://registry.npmjs.org/@lezer/html/-/html-1.3.13.tgz | MIT | sha512-oI7n6NJml729m7pjm9lvLvmXbdoMoi2f+1pwSDJkl9d68zGr7a9Btz8NdHTGQZtW2DA25ybeuv/SyDb9D5tseg== | Full |
+| @lezer/javascript | 1.5.4 | https://registry.npmjs.org/@lezer/javascript/-/javascript-1.5.4.tgz | MIT | sha512-vvYx3MhWqeZtGPwDStM2dwgljd5smolYD2lR2UyFcHfxbBQebqx8yjmFmxtJ/E6nN6u1D9srOiVWm3Rb4tmcUA== | Full |
+| @lezer/lr | 1.4.8 | https://registry.npmjs.org/@lezer/lr/-/lr-1.4.8.tgz | MIT | sha512-bPWa0Pgx69ylNlMlPvBPryqeLYQjyJjqPx+Aupm5zydLIF3NE+6MMLT8Yi23Bd9cif9VS00aUebn+6fDIGBcDA== | Full |
+| @lezer/markdown | 1.6.3 | https://registry.npmjs.org/@lezer/markdown/-/markdown-1.6.3.tgz | MIT | sha512-jpGm5Ps+XErS+xA4urw7ogEGkeZOahVQF21Z6oECF0sj+2liwZopd2+I8uH5I/vZsRuuze3OxBREIANLf6KKUw== | Full |
+| @marijn/find-cluster-break | 1.0.2 | https://registry.npmjs.org/@marijn/find-cluster-break/-/find-cluster-break-1.0.2.tgz | MIT | sha512-l0h88YhZFyKdXIFNfSWpyjStDjGHwZ/U7iobcK1cQQD8sejsONdQtTVU+1wVN1PBw40PiiHB1vA5S7VTfQiP9g== | Full |
+| @mermaid-js/parser | 1.2.0 | https://registry.npmjs.org/@mermaid-js/parser/-/parser-1.2.0.tgz | MIT | sha1-Jm1yjFTS1ANNJw+LMdeQ4mKWpfo= | Full |
+| @tauri-apps/api | 2.11.1 | https://registry.npmjs.org/@tauri-apps/api/-/api-2.11.1.tgz | Apache-2.0 OR MIT | sha512-M2FPuYND2m+wh5hfW9ZpSdxMPdEJovPBWwoHJmwUpysTYNHaOkVFN419m/K0LIgjb/7KU2vBgsUepJWugQCvAA== | Full |
+| @tauri-apps/plugin-dialog | 2.7.2 | https://registry.npmjs.org/@tauri-apps/plugin-dialog/-/plugin-dialog-2.7.2.tgz | MIT OR Apache-2.0 | sha512-pX0IGm1I3I6wc+zeKYcq1GSqogK6okCNX5fOdaNU5ab1AjGS6l1E5wFNjEb7meg7ZFSp0JUs+0jQGQNyOvLrsg== | Full |
+| @upsetjs/venn.js | 2.0.0 | https://registry.npmjs.org/@upsetjs/venn.js/-/venn.js-2.0.0.tgz | MIT | sha1-O+GSA4zdqSeqT4siq1Gvgqv0fzQ= | Full |
+| cose-base | 1.0.3 | https://registry.npmjs.org/cose-base/-/cose-base-1.0.3.tgz | MIT | sha1-ZQM0tBuGlXilQzWLgM2n4Kvgpgo= | Full |
+| cose-base | 2.2.0 | https://registry.npmjs.org/cose-base/-/cose-base-2.2.0.tgz | MIT | sha1-HDlcNbbhC7g/l2nKi4F9YUrdXAE= | Full |
+| crelt | 1.0.6 | https://registry.npmjs.org/crelt/-/crelt-1.0.6.tgz | MIT | sha512-VQ2MBenTq1fWZUH9DJNGti7kKv6EeAuYr3cLwxUWhIu1baTaXh4Ib5W2CqHVqib4/MqbYGJqiL3Zb8GJZr3l4g== | Full |
+| cytoscape | 3.34.0 | https://registry.npmjs.org/cytoscape/-/cytoscape-3.34.0.tgz | MIT | sha1-X74usc92sHCo7NVkfDX2WqCXycY= | Full |
+| cytoscape-cose-bilkent | 4.1.0 | https://registry.npmjs.org/cytoscape-cose-bilkent/-/cytoscape-cose-bilkent-4.1.0.tgz | MIT | sha1-di+hId+ZMP/rUaSV2HkXxXCsIJs= | Full |
+| cytoscape-fcose | 2.2.0 | https://registry.npmjs.org/cytoscape-fcose/-/cytoscape-fcose-2.2.0.tgz | MIT | sha1-5Nb2SQ30+rWK6c6p5cOrjXRy9HE= | Full |
+| d3 | 7.9.0 | https://registry.npmjs.org/d3/-/d3-7.9.0.tgz | ISC | sha1-V556yz10nK+IYL0XQa6NNxBwzV0= | Full |
+| d3-array | 3.2.4 | https://registry.npmjs.org/d3-array/-/d3-array-3.2.4.tgz | ISC | sha1-Ff7DOyN/l6xdfJhtx32ic6jtC7U= | Full |
+| d3-array | 2.12.1 | https://registry.npmjs.org/d3-array/-/d3-array-2.12.1.tgz | BSD-3-Clause | sha1-4gtBqvzf/fXVCSgATs7PgVpGXoE= | Full |
+| d3-axis | 3.0.0 | https://registry.npmjs.org/d3-axis/-/d3-axis-3.0.0.tgz | ISC | sha1-xCpKE+gTHWN7dF/Clzgkz+r5MyI= | Full |
+| d3-brush | 3.0.0 | https://registry.npmjs.org/d3-brush/-/d3-brush-3.0.0.tgz | ISC | sha1-b3Z8Ttjct53n7ePhwPieY+9k0xw= | Full |
+| d3-chord | 3.0.1 | https://registry.npmjs.org/d3-chord/-/d3-chord-3.0.1.tgz | ISC | sha1-0VbWH0hfzoMn5qvzOctB2Mu6aWY= | Full |
+| d3-color | 3.1.0 | https://registry.npmjs.org/d3-color/-/d3-color-3.1.0.tgz | ISC | sha1-OVsoM9+scVB/EqwvevI7+BneJOI= | Full |
+| d3-contour | 4.0.2 | https://registry.npmjs.org/d3-contour/-/d3-contour-4.0.2.tgz | ISC | sha1-u5IGO8jFZjrLJCL5nHPLtsauO8w= | Full |
+| d3-delaunay | 6.0.4 | https://registry.npmjs.org/d3-delaunay/-/d3-delaunay-6.0.4.tgz | ISC | sha1-mBaQOHM6ClurvtpVBU95W7nkpYs= | Full |
+| d3-dispatch | 3.0.1 | https://registry.npmjs.org/d3-dispatch/-/d3-dispatch-3.0.1.tgz | ISC | sha1-X8dShOnCN1w2yDlBGgz1UMv8TV4= | Full |
+| d3-drag | 3.0.0 | https://registry.npmjs.org/d3-drag/-/d3-drag-3.0.0.tgz | ISC | sha1-mUqunNI8cZ9TteEOOgphCMaWB7o= | Full |
+| d3-dsv | 3.0.1 | https://registry.npmjs.org/d3-dsv/-/d3-dsv-3.0.1.tgz | ISC | sha1-xjr5ePTWoNCEpSpnOSK+IWB4m3M= | Full |
+| d3-ease | 3.0.1 | https://registry.npmjs.org/d3-ease/-/d3-ease-3.0.1.tgz | BSD-3-Clause | sha1-llisOKIUDVnTRhYPH2ww/aC9EvQ= | Full |
+| d3-fetch | 3.0.1 | https://registry.npmjs.org/d3-fetch/-/d3-fetch-3.0.1.tgz | ISC | sha1-gxQb/5hWoO21443onNz+Y9CmCiI= | Full |
+| d3-force | 3.0.0 | https://registry.npmjs.org/d3-force/-/d3-force-3.0.0.tgz | ISC | sha1-Piuhph5wiI/j2RlOMNbRTuzhVcQ= | Full |
+| d3-format | 3.1.2 | https://registry.npmjs.org/d3-format/-/d3-format-3.1.2.tgz | ISC | sha1-Af20a1i+sfVbELQq1wtuNE1esq4= | Full |
+| d3-geo | 3.1.1 | https://registry.npmjs.org/d3-geo/-/d3-geo-3.1.1.tgz | ISC | sha1-YCfPUSRvmy69ZPmeAdx8M2QDOk0= | Full |
+| d3-hierarchy | 3.1.2 | https://registry.npmjs.org/d3-hierarchy/-/d3-hierarchy-3.1.2.tgz | ISC | sha1-sBzULB7tPUbbd6WWbPcm+MCRYMY= | Full |
+| d3-interpolate | 3.0.1 | https://registry.npmjs.org/d3-interpolate/-/d3-interpolate-3.0.1.tgz | ISC | sha1-PEeqWzLFs9+1bvP9Q0IHimMrQA0= | Full |
+| d3-path | 3.1.0 | https://registry.npmjs.org/d3-path/-/d3-path-3.1.0.tgz | ISC | sha1-It+TkDL7WnGuixgA1h3beFHEJSY= | Full |
+| d3-path | 1.0.9 | https://registry.npmjs.org/d3-path/-/d3-path-1.0.9.tgz | BSD-3-Clause | sha1-SMBQux/owmJJOoyvVSTj6VkXAc8= | Full |
+| d3-polygon | 3.0.1 | https://registry.npmjs.org/d3-polygon/-/d3-polygon-3.0.1.tgz | ISC | sha1-C0XT3RxIopyOBX5hNWk+yAvxY5g= | Full |
+| d3-quadtree | 3.0.1 | https://registry.npmjs.org/d3-quadtree/-/d3-quadtree-3.0.1.tgz | ISC | sha1-bco+i+Kzk8mp1RTau9gKkt7vGk8= | Full |
+| d3-random | 3.0.1 | https://registry.npmjs.org/d3-random/-/d3-random-3.0.1.tgz | ISC | sha1-1JJjeNMz2cC/0eb6AZTTCuuqIPQ= | Full |
+| d3-sankey | 0.12.3 | https://registry.npmjs.org/d3-sankey/-/d3-sankey-0.12.3.tgz | BSD-3-Clause | sha1-s8JoYnvXLl2AM26N5qy/7J0V0B0= | Full |
+| d3-scale | 4.0.2 | https://registry.npmjs.org/d3-scale/-/d3-scale-4.0.2.tgz | ISC | sha1-grOOjo/3CAdk+Nzsd71L45Nok5Y= | Full |
+| d3-scale-chromatic | 3.1.0 | https://registry.npmjs.org/d3-scale-chromatic/-/d3-scale-chromatic-3.1.0.tgz | ISC | sha1-NMOdopiyPCDgLxpLI5vQ8i5/ExQ= | Full |
+| d3-selection | 3.0.0 | https://registry.npmjs.org/d3-selection/-/d3-selection-3.0.0.tgz | ISC | sha1-wlM4IH76csxbm9FFihpBkB8eGzE= | Full |
+| d3-shape | 1.3.7 | https://registry.npmjs.org/d3-shape/-/d3-shape-1.3.7.tgz | BSD-3-Clause | sha1-32OAG+B7yYa8VPY3ibT+UCmStdc= | Full |
+| d3-shape | 3.2.0 | https://registry.npmjs.org/d3-shape/-/d3-shape-3.2.0.tgz | ISC | sha1-oag5y9m6RfKGdMadf4Vbz5HfxqU= | Full |
+| d3-time | 3.1.0 | https://registry.npmjs.org/d3-time/-/d3-time-3.1.0.tgz | ISC | sha1-kxDbVumS48AXXh7zheVF5Iqbtcc= | Full |
+| d3-time-format | 4.1.0 | https://registry.npmjs.org/d3-time-format/-/d3-time-format-4.1.0.tgz | ISC | sha1-erUlelBB0R7LT+cKXH0WoZW7QIo= | Full |
+| d3-timer | 3.0.1 | https://registry.npmjs.org/d3-timer/-/d3-timer-3.0.1.tgz | ISC | sha1-YoTSonCChbGrt+IB7aQ4CvNeY7A= | Full |
+| d3-transition | 3.0.1 | https://registry.npmjs.org/d3-transition/-/d3-transition-3.0.1.tgz | ISC | sha1-aGn93hRIhoB3/dWYkgDLYbKhZF8= | Full |
+| d3-zoom | 3.0.0 | https://registry.npmjs.org/d3-zoom/-/d3-zoom-3.0.0.tgz | ISC | sha1-0T9BZccyF//qpUKVzWlps+eu6PM= | Full |
+| dagre-d3-es | 7.0.14 | https://registry.npmjs.org/dagre-d3-es/-/dagre-d3-es-7.0.14.tgz | MIT | sha1-EnInbiZFfPO5faxWn48FMewzw3c= | Full |
+| dayjs | 1.11.21 | https://registry.npmjs.org/dayjs/-/dayjs-1.11.21.tgz | MIT | sha1-V/h1YuYt5288cEvSuNUi/DMGjrI= | Full |
+| delaunator | 5.1.0 | https://registry.npmjs.org/delaunator/-/delaunator-5.1.0.tgz | ISC | sha1-0TJx+/Ov9nU/nqbiNVV/IJAQRuo= | Full |
+| dompurify | 3.4.12 | https://registry.npmjs.org/dompurify/-/dompurify-3.4.12.tgz | (MPL-2.0 OR Apache-2.0) | sha1-b6ImXpu9zogsSs5BB2JgUbRI/6g= | Full |
+| es-toolkit | 1.50.0 | https://registry.npmjs.org/es-toolkit/-/es-toolkit-1.50.0.tgz | MIT | sha1-JmXCHQq3Yob0eOzjojVGMJeuq9M= | Full |
+| highlight.js | 11.11.1 | https://registry.npmjs.org/highlight.js/-/highlight.js-11.11.1.tgz | BSD-3-Clause | sha1-/KBvoOWu7PbE1DcjkTX6vBUhNYU= | Full |
+| internmap | 1.0.1 | https://registry.npmjs.org/internmap/-/internmap-1.0.1.tgz | ISC | sha1-ABfMijuZYF8DAvKxmNJy4BXl35U= | Full |
+| internmap | 2.0.3 | https://registry.npmjs.org/internmap/-/internmap-2.0.3.tgz | ISC | sha1-ZoXyN1XkPFJOJR0py8lySOMGEAk= | Full |
+| js-yaml | 5.2.3 | https://registry.npmjs.org/js-yaml/-/js-yaml-5.2.3.tgz | MIT | sha1-CUKuj1B+IusOVGJIcXic1HcQblQ= | Full |
+| katex | 0.19.1 | https://registry.npmjs.org/katex/-/katex-0.19.1.tgz | MIT | sha512-jG8uKntjSEcm2EpQOh0XturpPuuC9r3Sq5HLHdsFdWZT27E672SF19QEi+of0/YeOy15lDgRhKvr5614uRrEfA== | Full |
+| katex | 0.16.47 | https://registry.npmjs.org/katex/-/katex-0.16.47.tgz | MIT | sha512-Eeo8Ys1doU1z+x8AZsPpQu+p/QcZBI5PeOo7QGQdy2x2m0MU/hYagBbGOmXwr5KVbEfVuWv9LpnQWeehogurjg== | Full |
+| khroma | 2.1.0 | https://registry.npmjs.org/khroma/-/khroma-2.1.0.tgz | UNKNOWN | sha1-RfLOlM4jGkN89bY8LohubrQru7E= | Full |
+| layout-base | 2.0.1 | https://registry.npmjs.org/layout-base/-/layout-base-2.0.1.tgz | MIT | sha1-0DN5E1hskPnCwHUpIGn1wtpd0oU= | Full |
+| layout-base | 1.0.2 | https://registry.npmjs.org/layout-base/-/layout-base-1.0.2.tgz | MIT | sha1-EpHilog8Miqd1MXdggY3IbU+JuI= | Full |
+| lodash-es | 4.18.1 | https://registry.npmjs.org/lodash-es/-/lodash-es-4.18.1.tgz | MIT | sha1-uWLuuA2dmDqQC/NClh+3QYyhCx0= | Full |
+| marked | 15.0.7 | https://registry.npmjs.org/marked/-/marked-15.0.7.tgz | MIT | sha512-dgLIeKGLx5FwziAnsk4ONoGwHwGPJzselimvlVskE9XLN4Orv9u2VA3GWw/lYUqjfA0rUT/6fqKwfZJapP9BEg== | Full |
+| marked | 16.4.2 | https://registry.npmjs.org/marked/-/marked-16.4.2.tgz | MIT | sha1-SVmmS+bEhvDbdGfq184ojeVCkKM= | Full |
+| marked-footnote | 1.4.0 | https://registry.npmjs.org/marked-footnote/-/marked-footnote-1.4.0.tgz | MIT | sha1-sI5hRWNP2F5JZYY2B9SvNcgvGdE= | Full |
+| mermaid | 11.16.0 | https://registry.npmjs.org/mermaid/-/mermaid-11.16.0.tgz | MIT | sha1-3JRryEvenQk7oUlA1J3x2ffYwy8= | Full |
+| robust-predicates | 3.0.3 | https://registry.npmjs.org/robust-predicates/-/robust-predicates-3.0.3.tgz | Unlicense | sha1-EJkGGzNJ4sWr7GwqsKzUQNJNQGI= | Full |
+| roughjs | 4.6.6 | https://registry.npmjs.org/roughjs/-/roughjs-4.6.6.tgz | MIT | sha1-EFn0ml4MgN7lQaAFsgzDIrIiFYs= | Full |
+| style-mod | 4.1.3 | https://registry.npmjs.org/style-mod/-/style-mod-4.1.3.tgz | MIT | sha512-i/n8VsZydrugj3Iuzll8+x/00GH2vnYsk1eomD8QiRrSAeW6ItbCQDtfXCeJHd0iwiNagqjQkvpvREEPtW3IoQ== | Full |
+| stylis | 4.4.0 | https://registry.npmjs.org/stylis/-/stylis-4.4.0.tgz | MIT | sha1-xYRsk0X0v8Ub0MvXyjWgdE9IWl0= | Full |
+| svg-pan-zoom | 3.6.2 | https://registry.npmjs.org/svg-pan-zoom/-/svg-pan-zoom-3.6.2.tgz | BSD-2-Clause | sha1-vhNlBiEbJCYnojSpZW+BKPy7q+0= | Full |
+| ts-dedent | 2.3.0 | https://registry.npmjs.org/ts-dedent/-/ts-dedent-2.3.0.tgz | MIT | sha1-j6w2x5ArVBwVSsE6J6xGeZevEfg= | Full |
+| uuid | 14.0.1 | https://registry.npmjs.org/uuid/-/uuid-14.0.1.tgz | MIT | sha1-ill1s+A4kCv9FpoQtSAvXsDPP68= | Full |
+| w3c-keyname | 2.2.8 | https://registry.npmjs.org/w3c-keyname/-/w3c-keyname-2.2.8.tgz | MIT | sha512-dpojBhNsCNN7T82Tm7k26A6G9ML3NkhDsnw9n/eoxSRlVBB4CEtIQ/KTCLI2Fwf3ataSXRhYFkQi3SlnFwPvPQ== | Full |
 
 ## @braintree/sanitize-url 7.1.2
 
@@ -101,7 +103,7 @@ License: MIT
 
 Source: https://github.com/braintree/sanitize-url#readme
 
-Package checksum: not recorded
+Package checksum: sha1-yiA1sP7+lWqGdv8Maa9z5gX82B8=
 
 ```text
 MIT License
@@ -127,13 +129,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @codemirror/autocomplete 6.20.4
+## @codemirror/autocomplete 6.20.0
 
 License: MIT
 
-Source: git+https://code.haverbeke.berlin/codemirror/autocomplete.git
+Source: https://github.com/codemirror/autocomplete.git
 
-Package checksum: not recorded
+Package checksum: sha512-bOwvTOIJcG5FVo5gUUupiwYh8MioPLQ4UcqbcRf7UQ98X90tCa9E1kZ3Z7tqwpZxYyOvh1YTYbmZE9RTfTp5hg==
 
 ```text
 MIT License
@@ -159,13 +161,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @codemirror/commands 6.11.2
+## @codemirror/commands 6.10.2
 
 License: MIT
 
-Source: git+https://code.haverbeke.berlin/codemirror/commands.git
+Source: git+https://github.com/codemirror/commands.git
 
-Package checksum: not recorded
+Package checksum: sha512-vvX1fsih9HledO1c9zdotZYUZnE4xV0m6i3m25s5DIfXofuprk6cRcLUZvSk3CASUbwjQX21tOGbkY2BH8TpnQ==
 
 ```text
 MIT License
@@ -197,7 +199,7 @@ License: MIT
 
 Source: https://github.com/codemirror/lang-css.git
 
-Package checksum: not recorded
+Package checksum: sha512-kr5fwBGiGtmz6l0LSJIbno9QrifNMUusivHbnA1H6Dmqy4HZFte3UAICix1VuKo0lMPKQr2rqB+0BkKi/S3Ejg==
 
 ```text
 MIT License
@@ -223,13 +225,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @codemirror/lang-html 6.4.12
+## @codemirror/lang-html 6.4.11
 
 License: MIT
 
-Source: git+https://code.haverbeke.berlin/codemirror/lang-html.git
+Source: https://github.com/codemirror/lang-html.git
 
-Package checksum: not recorded
+Package checksum: sha512-9NsXp7Nwp891pQchI7gPdTwBuSuT3K65NGTHWHNJ55HjYcHLllr0rbIZNdOzas9ztc1EUVBlHou85FFZS4BNnw==
 
 ```text
 MIT License
@@ -255,13 +257,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @codemirror/lang-javascript 6.2.5
+## @codemirror/lang-javascript 6.2.4
 
 License: MIT
 
-Source: git+https://github.com/codemirror/lang-javascript.git
+Source: https://github.com/codemirror/lang-javascript.git
 
-Package checksum: not recorded
+Package checksum: sha512-0WVmhp1QOqZ4Rt6GlVGwKJN3KW7Xh4H2q8ZZNGZaP6lRdxXJzmjm4FqvmOojVj6khWJHIb9sp7U/72W7xQgqAA==
 
 ```text
 MIT License
@@ -287,13 +289,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @codemirror/lang-markdown 6.5.3
+## @codemirror/lang-markdown 6.5.0
 
 License: MIT
 
-Source: git+https://code.haverbeke.berlin/codemirror/lang-markdown.git
+Source: https://github.com/codemirror/lang-markdown.git
 
-Package checksum: not recorded
+Package checksum: sha512-0K40bZ35jpHya6FriukbgaleaqzBLZfOh7HuzqbMxBXkbYMJDxfF39c23xOgxFezR+3G+tR2/Mup+Xk865OMvw==
 
 ```text
 MIT License
@@ -319,13 +321,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @codemirror/language 6.13.1
+## @codemirror/language 6.12.1
 
 License: MIT
 
-Source: git+https://code.haverbeke.berlin/codemirror/language.git
+Source: https://github.com/codemirror/language.git
 
-Package checksum: not recorded
+Package checksum: sha512-Fa6xkSiuGKc8XC8Cn96T+TQHYj4ZZ7RdFmXA3i9xe/3hLHfwPZdM+dqfX0Cp0zQklBKhVD8Yzc8LS45rkqcwpQ==
 
 ```text
 MIT License
@@ -351,13 +353,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @codemirror/search 6.7.3
+## @codemirror/search 6.6.0
 
 License: MIT
 
-Source: git+https://code.haverbeke.berlin/codemirror/search.git
+Source: git+https://github.com/codemirror/search.git
 
-Package checksum: not recorded
+Package checksum: sha512-koFuNXcDvyyotWcgOnZGmY7LZqEOXZaaxD/j6n18TCLx2/9HieZJ5H6hs1g8FiRxBD0DNfs0nXn17g872RmYdw==
 
 ```text
 MIT License
@@ -383,13 +385,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @codemirror/state 6.7.6
+## @codemirror/state 6.5.4
 
 License: MIT
 
-Source: git+https://code.haverbeke.berlin/codemirror/state.git
+Source: git+https://github.com/codemirror/state.git
 
-Package checksum: not recorded
+Package checksum: sha512-8y7xqG/hpB53l25CIoit9/ngxdfoG+fx+V3SHBrinnhOtLvKHRyAJJuHzkWrR4YXXLX8eXBsejgAAxHUOdW1yw==
 
 ```text
 MIT License
@@ -415,45 +417,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @codemirror/streamparser 6.0.0
+## @codemirror/view 6.39.15
 
 License: MIT
 
-Source: git+https://code.haverbeke.berlin/codemirror/streamparser.git
+Source: git+https://github.com/codemirror/view.git
 
-Package checksum: not recorded
-
-```text
-MIT License
-
-Copyright (C) 2018-2021 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
-```
-
-## @codemirror/view 6.44.2
-
-License: MIT
-
-Source: git+https://code.haverbeke.berlin/codemirror/view.git
-
-Package checksum: not recorded
+Package checksum: sha512-aCWjgweIIXLBHh7bY6cACvXuyrZ0xGafjQ2VInjp4RM4gMfscK5uESiNdrH0pE+e1lZr2B4ONGsjchl2KsKZzg==
 
 ```text
 MIT License
@@ -479,13 +449,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @iconify/utils 3.1.8
+## @iconify/utils 3.1.4
 
 License: MIT
 
 Source: https://iconify.design/docs/libraries/utils/
 
-Package checksum: not recorded
+Package checksum: sha1-BNrQFOjtgLG740H10JAFnqDGBXg=
 
 ```text
 MIT License
@@ -511,13 +481,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## @lezer/common 1.5.7
+## @lezer/common 1.5.1
 
 License: MIT
 
-Source: git+https://code.haverbeke.berlin/lezer/common.git
+Source: https://github.com/lezer-parser/common.git
 
-Package checksum: not recorded
+Package checksum: sha512-6YRVG9vBkaY7p1IVxL4s44n5nUnaNnGM2/AckNgYOnxTG2kWh1vR8BMxPseWPjRNpb5VtXnMpeYAEAADoRV1Iw==
 
 ```text
 MIT License
@@ -543,13 +513,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @lezer/css 1.3.9
+## @lezer/css 1.3.1
 
 License: MIT
 
-Source: git+https://code.haverbeke.berlin/lezer/css.git
+Source: https://github.com/lezer-parser/css.git
 
-Package checksum: not recorded
+Package checksum: sha512-PYAKeUVBo3HFThruRyp/iK91SwiZJnzXh8QzkQlwijB5y+N5iB28+iLk78o2zmKqqV0uolNhCwFqB8LA7b0Svg==
 
 ```text
 MIT License
@@ -575,13 +545,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @lezer/highlight 1.2.5
+## @lezer/highlight 1.2.3
 
 License: MIT
 
-Source: git+https://code.haverbeke.berlin/lezer/highlight.git
+Source: https://github.com/lezer-parser/highlight.git
 
-Package checksum: not recorded
+Package checksum: sha512-qXdH7UqTvGfdVBINrgKhDsVTJTxactNNxLk7+UMwZhU13lMHaOBlJe9Vqp907ya56Y3+ed2tlqzys7jDkTmW0g==
 
 ```text
 MIT License
@@ -613,7 +583,7 @@ License: MIT
 
 Source: https://github.com/lezer-parser/html.git
 
-Package checksum: not recorded
+Package checksum: sha512-oI7n6NJml729m7pjm9lvLvmXbdoMoi2f+1pwSDJkl9d68zGr7a9Btz8NdHTGQZtW2DA25ybeuv/SyDb9D5tseg==
 
 ```text
 MIT License
@@ -639,13 +609,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @lezer/javascript 1.5.7
+## @lezer/javascript 1.5.4
 
 License: MIT
 
-Source: git+https://code.haverbeke.berlin/lezer/javascript.git
+Source: https://github.com/lezer-parser/javascript.git
 
-Package checksum: not recorded
+Package checksum: sha512-vvYx3MhWqeZtGPwDStM2dwgljd5smolYD2lR2UyFcHfxbBQebqx8yjmFmxtJ/E6nN6u1D9srOiVWm3Rb4tmcUA==
 
 ```text
 MIT License
@@ -671,13 +641,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @lezer/lr 1.4.13
+## @lezer/lr 1.4.8
 
 License: MIT
 
-Source: git+https://code.haverbeke.berlin/lezer/lr.git
+Source: https://github.com/lezer-parser/lr.git
 
-Package checksum: not recorded
+Package checksum: sha512-bPWa0Pgx69ylNlMlPvBPryqeLYQjyJjqPx+Aupm5zydLIF3NE+6MMLT8Yi23Bd9cif9VS00aUebn+6fDIGBcDA==
 
 ```text
 MIT License
@@ -703,13 +673,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @lezer/markdown 1.8.3
+## @lezer/markdown 1.6.3
 
 License: MIT
 
-Source: git+https://code.haverbeke.berlin/lezer/markdown.git
+Source: https://github.com/lezer-parser/markdown.git
 
-Package checksum: not recorded
+Package checksum: sha512-jpGm5Ps+XErS+xA4urw7ogEGkeZOahVQF21Z6oECF0sj+2liwZopd2+I8uH5I/vZsRuuze3OxBREIANLf6KKUw==
 
 ```text
 MIT License
@@ -735,13 +705,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @marijn/find-cluster-break 1.0.4
+## @marijn/find-cluster-break 1.0.2
 
 License: MIT
 
-Source: https://code.haverbeke.berlin/marijn/find-cluster-break
+Source: https://github.com/marijnh/find-cluster-break#readme
 
-Package checksum: not recorded
+Package checksum: sha512-l0h88YhZFyKdXIFNfSWpyjStDjGHwZ/U7iobcK1cQQD8sejsONdQtTVU+1wVN1PBw40PiiHB1vA5S7VTfQiP9g==
 
 ```text
 MIT License
@@ -767,13 +737,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## @mermaid-js/parser 1.2.1
+## @mermaid-js/parser 1.2.0
 
 License: MIT
 
 Source: https://github.com/mermaid-js/mermaid/tree/develop/packages/mermaid/parser/#readme
 
-Package checksum: not recorded
+Package checksum: sha1-Jm1yjFTS1ANNJw+LMdeQ4mKWpfo=
 
 ```text
 The MIT License (MIT)
@@ -805,7 +775,7 @@ License: Apache-2.0 OR MIT
 
 Source: https://github.com/tauri-apps/tauri#readme
 
-Package checksum: not recorded
+Package checksum: sha512-M2FPuYND2m+wh5hfW9ZpSdxMPdEJovPBWwoHJmwUpysTYNHaOkVFN419m/K0LIgjb/7KU2vBgsUepJWugQCvAA==
 
 The package did not include a standalone notice file; see its source for the license text.
 
@@ -813,7 +783,7 @@ The package did not include a standalone notice file; see its source for the lic
 
 License: MIT OR Apache-2.0
 
-Package checksum: not recorded
+Package checksum: sha512-pX0IGm1I3I6wc+zeKYcq1GSqogK6okCNX5fOdaNU5ab1AjGS6l1E5wFNjEb7meg7ZFSp0JUs+0jQGQNyOvLrsg==
 
 ```text
 SPDXVersion: SPDX-2.1
@@ -844,7 +814,7 @@ License: MIT
 
 Source: https://github.com/upsetjs/venn.js
 
-Package checksum: not recorded
+Package checksum: sha1-O+GSA4zdqSeqT4siq1Gvgqv0fzQ=
 
 ```text
 MIT License
@@ -877,7 +847,7 @@ License: MIT
 
 Source: https://github.com/iVis-at-Bilkent/cose-base#readme
 
-Package checksum: not recorded
+Package checksum: sha1-ZQM0tBuGlXilQzWLgM2n4Kvgpgo=
 
 ```text
 MIT License
@@ -909,7 +879,7 @@ License: MIT
 
 Source: https://github.com/iVis-at-Bilkent/cose-base#readme
 
-Package checksum: not recorded
+Package checksum: sha1-HDlcNbbhC7g/l2nKi4F9YUrdXAE=
 
 ```text
 MIT License
@@ -935,13 +905,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## crelt 1.0.7
+## crelt 1.0.6
 
 License: MIT
 
-Source: https://code.haverbeke.berlin/marijn/crelt
+Source: https://github.com/marijnh/crelt#readme
 
-Package checksum: not recorded
+Package checksum: sha512-VQ2MBenTq1fWZUH9DJNGti7kKv6EeAuYr3cLwxUWhIu1baTaXh4Ib5W2CqHVqib4/MqbYGJqiL3Zb8GJZr3l4g==
 
 ```text
 Copyright (C) 2020 by Marijn Haverbeke <marijn@haverbeke.berlin>
@@ -965,13 +935,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## cytoscape 3.35.0
+## cytoscape 3.34.0
 
 License: MIT
 
 Source: http://js.cytoscape.org
 
-Package checksum: not recorded
+Package checksum: sha1-X74usc92sHCo7NVkfDX2WqCXycY=
 
 ```text
 Copyright (c) 2016-2026, The Cytoscape Consortium.
@@ -1001,7 +971,7 @@ License: MIT
 
 Source: https://github.com/cytoscape/cytoscape.js-cose-bilkent
 
-Package checksum: not recorded
+Package checksum: sha1-di+hId+ZMP/rUaSV2HkXxXCsIJs=
 
 ```text
 Copyright (c) 2016-2018, The Cytoscape Consortium.
@@ -1031,7 +1001,7 @@ License: MIT
 
 Source: https://github.com/iVis-at-Bilkent/cytoscape.js-fcose
 
-Package checksum: not recorded
+Package checksum: sha1-5Nb2SQ30+rWK6c6p5cOrjXRy9HE=
 
 ```text
 Copyright (c) 2018 - present, iVis-at-Bilkent.
@@ -1055,16 +1025,40 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## d3 7.9.2
+## d3 7.9.0
 
 License: ISC
 
 Source: https://d3js.org
 
-Package checksum: not recorded
+Package checksum: sha1-V556yz10nK+IYL0XQa6NNxBwzV0=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2023 Mike Bostock
+
+Permission to use, copy, modify, and/or distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
+```
+
+## d3-array 3.2.4
+
+License: ISC
+
+Source: https://d3js.org/d3-array/
+
+Package checksum: sha1-Ff7DOyN/l6xdfJhtx32ic6jtC7U=
+
+```text
+Copyright 2010-2023 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1085,7 +1079,7 @@ License: BSD-3-Clause
 
 Source: https://d3js.org/d3-array/
 
-Package checksum: not recorded
+Package checksum: sha1-4gtBqvzf/fXVCSgATs7PgVpGXoE=
 
 ```text
 Copyright 2010-2020 Mike Bostock
@@ -1117,40 +1111,16 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-## d3-array 3.2.5
-
-License: ISC
-
-Source: https://d3js.org/d3-array/
-
-Package checksum: not recorded
-
-```text
-Copyright 2010-2026 Mike Bostock
-
-Permission to use, copy, modify, and/or distribute this software for any purpose
-with or without fee is hereby granted, provided that the above copyright notice
-and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
-REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
-FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
-INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
-OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
-TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
-THIS SOFTWARE.
-```
-
-## d3-axis 3.0.1
+## d3-axis 3.0.0
 
 License: ISC
 
 Source: https://d3js.org/d3-axis/
 
-Package checksum: not recorded
+Package checksum: sha1-xCpKE+gTHWN7dF/Clzgkz+r5MyI=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1165,16 +1135,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-brush 3.0.1
+## d3-brush 3.0.0
 
 License: ISC
 
 Source: https://d3js.org/d3-brush/
 
-Package checksum: not recorded
+Package checksum: sha1-b3Z8Ttjct53n7ePhwPieY+9k0xw=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1189,16 +1159,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-chord 3.0.2
+## d3-chord 3.0.1
 
 License: ISC
 
 Source: https://d3js.org/d3-chord/
 
-Package checksum: not recorded
+Package checksum: sha1-0VbWH0hfzoMn5qvzOctB2Mu6aWY=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1213,16 +1183,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-color 3.1.1
+## d3-color 3.1.0
 
 License: ISC
 
 Source: https://d3js.org/d3-color/
 
-Package checksum: not recorded
+Package checksum: sha1-OVsoM9+scVB/EqwvevI7+BneJOI=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2022 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1237,16 +1207,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-contour 4.0.3
+## d3-contour 4.0.2
 
 License: ISC
 
 Source: https://d3js.org/d3-contour/
 
-Package checksum: not recorded
+Package checksum: sha1-u5IGO8jFZjrLJCL5nHPLtsauO8w=
 
 ```text
-Copyright 2012-2026 Mike Bostock
+Copyright 2012-2023 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1261,16 +1231,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-delaunay 6.0.6
+## d3-delaunay 6.0.4
 
 License: ISC
 
 Source: https://github.com/d3/d3-delaunay
 
-Package checksum: not recorded
+Package checksum: sha1-mBaQOHM6ClurvtpVBU95W7nkpYs=
 
 ```text
-Copyright 2018-2026 Observable, Inc.
+Copyright 2018-2021 Observable, Inc.
 Copyright 2021 Mapbox
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
@@ -1286,16 +1256,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-dispatch 3.0.2
+## d3-dispatch 3.0.1
 
 License: ISC
 
 Source: https://d3js.org/d3-dispatch/
 
-Package checksum: not recorded
+Package checksum: sha1-X8dShOnCN1w2yDlBGgz1UMv8TV4=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1310,16 +1280,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-drag 3.0.1
+## d3-drag 3.0.0
 
 License: ISC
 
 Source: https://d3js.org/d3-drag/
 
-Package checksum: not recorded
+Package checksum: sha1-mUqunNI8cZ9TteEOOgphCMaWB7o=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1334,16 +1304,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-dsv 3.0.2
+## d3-dsv 3.0.1
 
 License: ISC
 
 Source: https://d3js.org/d3-dsv/
 
-Package checksum: not recorded
+Package checksum: sha1-xjr5ePTWoNCEpSpnOSK+IWB4m3M=
 
 ```text
-Copyright 2013-2026 Mike Bostock
+Copyright 2013-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1358,16 +1328,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-ease 3.0.2
+## d3-ease 3.0.1
 
 License: BSD-3-Clause
 
 Source: https://d3js.org/d3-ease/
 
-Package checksum: not recorded
+Package checksum: sha1-llisOKIUDVnTRhYPH2ww/aC9EvQ=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 Copyright 2001 Robert Penner
 All rights reserved.
 
@@ -1397,16 +1367,16 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-## d3-fetch 3.0.2
+## d3-fetch 3.0.1
 
 License: ISC
 
 Source: https://d3js.org/d3-fetch/
 
-Package checksum: not recorded
+Package checksum: sha1-gxQb/5hWoO21443onNz+Y9CmCiI=
 
 ```text
-Copyright 2016-2026 Mike Bostock
+Copyright 2016-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1421,16 +1391,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-force 3.0.1
+## d3-force 3.0.0
 
 License: ISC
 
 Source: https://d3js.org/d3-force/
 
-Package checksum: not recorded
+Package checksum: sha1-Piuhph5wiI/j2RlOMNbRTuzhVcQ=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1445,13 +1415,13 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-format 3.1.3
+## d3-format 3.1.2
 
 License: ISC
 
 Source: https://d3js.org/d3-format/
 
-Package checksum: not recorded
+Package checksum: sha1-Af20a1i+sfVbELQq1wtuNE1esq4=
 
 ```text
 Copyright 2010-2026 Mike Bostock
@@ -1469,16 +1439,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-geo 3.1.2
+## d3-geo 3.1.1
 
 License: ISC
 
 Source: https://d3js.org/d3-geo/
 
-Package checksum: not recorded
+Package checksum: sha1-YCfPUSRvmy69ZPmeAdx8M2QDOk0=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2024 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1514,16 +1484,16 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## d3-hierarchy 3.1.3
+## d3-hierarchy 3.1.2
 
 License: ISC
 
 Source: https://d3js.org/d3-hierarchy/
 
-Package checksum: not recorded
+Package checksum: sha1-sBzULB7tPUbbd6WWbPcm+MCRYMY=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1538,16 +1508,40 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-interpolate 3.0.2
+## d3-interpolate 3.0.1
 
 License: ISC
 
 Source: https://d3js.org/d3-interpolate/
 
-Package checksum: not recorded
+Package checksum: sha1-PEeqWzLFs9+1bvP9Q0IHimMrQA0=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
+
+Permission to use, copy, modify, and/or distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
+```
+
+## d3-path 3.1.0
+
+License: ISC
+
+Source: https://d3js.org/d3-path/
+
+Package checksum: sha1-It+TkDL7WnGuixgA1h3beFHEJSY=
+
+```text
+Copyright 2015-2022 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1568,7 +1562,7 @@ License: BSD-3-Clause
 
 Source: https://d3js.org/d3-path/
 
-Package checksum: not recorded
+Package checksum: sha1-SMBQux/owmJJOoyvVSTj6VkXAc8=
 
 ```text
 Copyright 2015-2016 Mike Bostock
@@ -1600,40 +1594,16 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-## d3-path 3.1.1
-
-License: ISC
-
-Source: https://d3js.org/d3-path/
-
-Package checksum: not recorded
-
-```text
-Copyright 2015-2026 Mike Bostock
-
-Permission to use, copy, modify, and/or distribute this software for any purpose
-with or without fee is hereby granted, provided that the above copyright notice
-and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
-REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
-FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
-INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
-OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
-TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
-THIS SOFTWARE.
-```
-
-## d3-polygon 3.0.2
+## d3-polygon 3.0.1
 
 License: ISC
 
 Source: https://d3js.org/d3-polygon/
 
-Package checksum: not recorded
+Package checksum: sha1-C0XT3RxIopyOBX5hNWk+yAvxY5g=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1648,16 +1618,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-quadtree 3.0.2
+## d3-quadtree 3.0.1
 
 License: ISC
 
 Source: https://d3js.org/d3-quadtree/
 
-Package checksum: not recorded
+Package checksum: sha1-bco+i+Kzk8mp1RTau9gKkt7vGk8=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1672,16 +1642,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-random 3.0.2
+## d3-random 3.0.1
 
 License: ISC
 
 Source: https://d3js.org/d3-random/
 
-Package checksum: not recorded
+Package checksum: sha1-1JJjeNMz2cC/0eb6AZTTCuuqIPQ=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1702,7 +1672,7 @@ License: BSD-3-Clause
 
 Source: https://github.com/d3/d3-sankey
 
-Package checksum: not recorded
+Package checksum: sha1-s8JoYnvXLl2AM26N5qy/7J0V0B0=
 
 ```text
 Copyright 2015, Mike Bostock
@@ -1734,16 +1704,16 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-## d3-scale 4.0.3
+## d3-scale 4.0.2
 
 License: ISC
 
 Source: https://d3js.org/d3-scale/
 
-Package checksum: not recorded
+Package checksum: sha1-grOOjo/3CAdk+Nzsd71L45Nok5Y=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1758,16 +1728,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-scale-chromatic 3.1.1
+## d3-scale-chromatic 3.1.0
 
 License: ISC
 
 Source: https://d3js.org/d3-scale-chromatic/
 
-Package checksum: not recorded
+Package checksum: sha1-NMOdopiyPCDgLxpLI5vQ8i5/ExQ=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2024 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1797,16 +1767,16 @@ CONDITIONS OF ANY KIND, either express or implied. See the License for the
 specific language governing permissions and limitations under the License.
 ```
 
-## d3-selection 3.0.1
+## d3-selection 3.0.0
 
 License: ISC
 
 Source: https://d3js.org/d3-selection/
 
-Package checksum: not recorded
+Package checksum: sha1-wlM4IH76csxbm9FFihpBkB8eGzE=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1827,7 +1797,7 @@ License: BSD-3-Clause
 
 Source: https://d3js.org/d3-shape/
 
-Package checksum: not recorded
+Package checksum: sha1-32OAG+B7yYa8VPY3ibT+UCmStdc=
 
 ```text
 Copyright 2010-2015 Mike Bostock
@@ -1859,16 +1829,16 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-## d3-shape 3.2.1
+## d3-shape 3.2.0
 
 License: ISC
 
 Source: https://d3js.org/d3-shape/
 
-Package checksum: not recorded
+Package checksum: sha1-oag5y9m6RfKGdMadf4Vbz5HfxqU=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2022 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1883,16 +1853,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-time 3.1.1
+## d3-time 3.1.0
 
 License: ISC
 
 Source: https://d3js.org/d3-time/
 
-Package checksum: not recorded
+Package checksum: sha1-kxDbVumS48AXXh7zheVF5Iqbtcc=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2022 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1907,16 +1877,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-time-format 4.1.1
+## d3-time-format 4.1.0
 
 License: ISC
 
 Source: https://d3js.org/d3-time-format/
 
-Package checksum: not recorded
+Package checksum: sha1-erUlelBB0R7LT+cKXH0WoZW7QIo=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1931,16 +1901,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-timer 3.0.2
+## d3-timer 3.0.1
 
 License: ISC
 
 Source: https://d3js.org/d3-timer/
 
-Package checksum: not recorded
+Package checksum: sha1-YoTSonCChbGrt+IB7aQ4CvNeY7A=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1955,16 +1925,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-transition 3.0.2
+## d3-transition 3.0.1
 
 License: ISC
 
 Source: https://d3js.org/d3-transition/
 
-Package checksum: not recorded
+Package checksum: sha1-aGn93hRIhoB3/dWYkgDLYbKhZF8=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -1979,16 +1949,16 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-## d3-zoom 3.0.1
+## d3-zoom 3.0.0
 
 License: ISC
 
 Source: https://d3js.org/d3-zoom/
 
-Package checksum: not recorded
+Package checksum: sha1-0T9BZccyF//qpUKVzWlps+eu6PM=
 
 ```text
-Copyright 2010-2026 Mike Bostock
+Copyright 2010-2021 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -2009,7 +1979,7 @@ License: MIT
 
 Source: git+https://github.com/tbo47/dagre-es.git
 
-Package checksum: not recorded
+Package checksum: sha1-EnInbiZFfPO5faxWn48FMewzw3c=
 
 ```text
 Original dagre-d3 copyright: Copyright (c) 2013 Chris Pettitt
@@ -2037,13 +2007,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## dayjs 1.11.23
+## dayjs 1.11.21
 
 License: MIT
 
 Source: https://day.js.org
 
-Package checksum: not recorded
+Package checksum: sha1-V/h1YuYt5288cEvSuNUi/DMGjrI=
 
 ```text
 MIT License
@@ -2069,13 +2039,39 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+## delaunator 5.1.0
+
+License: ISC
+
+Source: https://github.com/mapbox/delaunator.git
+
+Package checksum: sha1-0TJx+/Ov9nU/nqbiNVV/IJAQRuo=
+
+```text
+ISC License
+
+Copyright (c) 2026, Mapbox
+
+Permission to use, copy, modify, and/or distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
+```
+
 ## dompurify 3.4.12
 
 License: (MPL-2.0 OR Apache-2.0)
 
 Source: https://github.com/cure53/DOMPurify
 
-Package checksum: not recorded
+Package checksum: sha1-b6ImXpu9zogsSs5BB2JgUbRI/6g=
 
 ```text
 Apache License
@@ -2281,13 +2277,13 @@ Apache License
    limitations under the License.
 ```
 
-## es-toolkit 1.53.2
+## es-toolkit 1.50.0
 
 License: MIT
 
 Source: https://es-toolkit.dev
 
-Package checksum: not recorded
+Package checksum: sha1-JmXCHQq3Yob0eOzjojVGMJeuq9M=
 
 ```text
 MIT License
@@ -2319,7 +2315,7 @@ License: BSD-3-Clause
 
 Source: https://highlightjs.org/
 
-Package checksum: not recorded
+Package checksum: sha1-/KBvoOWu7PbE1DcjkTX6vBUhNYU=
 
 ```text
 BSD 3-Clause License
@@ -2359,7 +2355,31 @@ License: ISC
 
 Source: https://github.com/mbostock/internmap/
 
-Package checksum: not recorded
+Package checksum: sha1-ABfMijuZYF8DAvKxmNJy4BXl35U=
+
+```text
+Copyright 2021 Mike Bostock
+
+Permission to use, copy, modify, and/or distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
+```
+
+## internmap 2.0.3
+
+License: ISC
+
+Source: https://github.com/mbostock/internmap/
+
+Package checksum: sha1-ZoXyN1XkPFJOJR0py8lySOMGEAk=
 
 ```text
 Copyright 2021 Mike Bostock
@@ -2381,7 +2401,7 @@ THIS SOFTWARE.
 
 License: MIT
 
-Package checksum: not recorded
+Package checksum: sha1-CUKuj1B+IusOVGJIcXic1HcQblQ=
 
 ```text
 (The MIT License)
@@ -2407,13 +2427,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## katex 0.16.47
+## katex 0.19.1
 
 License: MIT
 
 Source: https://katex.org
 
-Package checksum: not recorded
+Package checksum: sha512-jG8uKntjSEcm2EpQOh0XturpPuuC9r3Sq5HLHdsFdWZT27E672SF19QEi+of0/YeOy15lDgRhKvr5614uRrEfA==
 
 ```text
 The MIT License (MIT)
@@ -2439,13 +2459,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## katex 0.19.1
+## katex 0.16.47
 
 License: MIT
 
 Source: https://katex.org
 
-Package checksum: not recorded
+Package checksum: sha512-Eeo8Ys1doU1z+x8AZsPpQu+p/QcZBI5PeOo7QGQdy2x2m0MU/hYagBbGOmXwr5KVbEfVuWv9LpnQWeehogurjg==
 
 ```text
 The MIT License (MIT)
@@ -2475,7 +2495,7 @@ SOFTWARE.
 
 License: UNKNOWN
 
-Package checksum: not recorded
+Package checksum: sha1-RfLOlM4jGkN89bY8LohubrQru7E=
 
 ```text
 The MIT License (MIT)
@@ -2501,13 +2521,13 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-## layout-base 1.0.2
+## layout-base 2.0.1
 
 License: MIT
 
 Source: https://github.com/iVis-at-Bilkent/layout-base#readme
 
-Package checksum: not recorded
+Package checksum: sha1-0DN5E1hskPnCwHUpIGn1wtpd0oU=
 
 ```text
 MIT License
@@ -2533,13 +2553,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## layout-base 2.0.1
+## layout-base 1.0.2
 
 License: MIT
 
 Source: https://github.com/iVis-at-Bilkent/layout-base#readme
 
-Package checksum: not recorded
+Package checksum: sha1-EpHilog8Miqd1MXdggY3IbU+JuI=
 
 ```text
 MIT License
@@ -2571,7 +2591,7 @@ License: MIT
 
 Source: https://lodash.com/custom-builds
 
-Package checksum: not recorded
+Package checksum: sha1-uWLuuA2dmDqQC/NClh+3QYyhCx0=
 
 ```text
 Copyright OpenJS Foundation and other contributors <https://openjsf.org/>
@@ -2623,13 +2643,13 @@ licenses; we recommend you read them, as their terms may differ from the
 terms above.
 ```
 
-## marked 15.0.12
+## marked 15.0.7
 
 License: MIT
 
 Source: https://marked.js.org
 
-Package checksum: not recorded
+Package checksum: sha512-dgLIeKGLx5FwziAnsk4ONoGwHwGPJzselimvlVskE9XLN4Orv9u2VA3GWw/lYUqjfA0rUT/6fqKwfZJapP9BEg==
 
 ```text
 # License information
@@ -2684,7 +2704,7 @@ License: MIT
 
 Source: https://marked.js.org
 
-Package checksum: not recorded
+Package checksum: sha1-SVmmS+bEhvDbdGfq184ojeVCkKM=
 
 ```text
 # License information
@@ -2739,7 +2759,7 @@ License: MIT
 
 Source: https://github.com/bent10/marked-extensions/tree/main/packages/footnote
 
-Package checksum: not recorded
+Package checksum: sha1-sI5hRWNP2F5JZYY2B9SvNcgvGdE=
 
 The package did not include a standalone notice file; see its source for the license text.
 
@@ -2749,7 +2769,7 @@ License: MIT
 
 Source: https://github.com/mermaid-js/mermaid
 
-Package checksum: not recorded
+Package checksum: sha1-3JRryEvenQk7oUlA1J3x2ffYwy8=
 
 ```text
 The MIT License (MIT)
@@ -2775,13 +2795,48 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+## robust-predicates 3.0.3
+
+License: Unlicense
+
+Source: https://github.com/mourner/robust-predicates.git
+
+Package checksum: sha1-EJkGGzNJ4sWr7GwqsKzUQNJNQGI=
+
+```text
+This is free and unencumbered software released into the public domain.
+
+Anyone is free to copy, modify, publish, use, compile, sell, or
+distribute this software, either in source code form or as a compiled
+binary, for any purpose, commercial or non-commercial, and by any
+means.
+
+In jurisdictions that recognize copyright laws, the author or authors
+of this software dedicate any and all copyright interest in the
+software to the public domain. We make this dedication for the benefit
+of the public at large and to the detriment of our heirs and
+successors. We intend this dedication to be an overt act of
+relinquishment in perpetuity of all present and future rights to this
+software under copyright law.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+
+For more information, please refer to <http://unlicense.org>
+```
+
 ## roughjs 4.6.6
 
 License: MIT
 
 Source: https://roughjs.com
 
-Package checksum: not recorded
+Package checksum: sha1-EFn0ml4MgN7lQaAFsgzDIrIiFYs=
 
 ```text
 MIT License
@@ -2807,13 +2862,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## style-mod 4.1.5
+## style-mod 4.1.3
 
 License: MIT
 
-Source: https://code.haverbeke.berlin/marijn/style-mod
+Source: git+https://github.com/marijnh/style-mod.git
 
-Package checksum: not recorded
+Package checksum: sha512-i/n8VsZydrugj3Iuzll8+x/00GH2vnYsk1eomD8QiRrSAeW6ItbCQDtfXCeJHd0iwiNagqjQkvpvREEPtW3IoQ==
 
 ```text
 Copyright (C) 2018 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
@@ -2843,7 +2898,7 @@ License: MIT
 
 Source: https://github.com/thysultan/stylis.js
 
-Package checksum: not recorded
+Package checksum: sha1-xYRsk0X0v8Ub0MvXyjWgdE9IWl0=
 
 ```text
 MIT License
@@ -2875,7 +2930,7 @@ License: BSD-2-Clause
 
 Source: https://github.com/bumbu/svg-pan-zoom
 
-Package checksum: not recorded
+Package checksum: sha1-vhNlBiEbJCYnojSpZW+BKPy7q+0=
 
 ```text
 Copyright 2009-2010 Andrea Leofreddi <a.leofreddi@vleo.net>
@@ -2909,7 +2964,7 @@ License: MIT
 
 Source: https://github.com/tamino-martinius/node-ts-dedent.git
 
-Package checksum: not recorded
+Package checksum: sha1-j6w2x5ArVBwVSsE6J6xGeZevEfg=
 
 ```text
 MIT License
@@ -2935,13 +2990,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## uuid 14.0.3
+## uuid 14.0.1
 
 License: MIT
 
 Source: https://github.com/uuidjs/uuid.git
 
-Package checksum: not recorded
+Package checksum: sha1-ill1s+A4kCv9FpoQtSAvXsDPP68=
 
 ```text
 The MIT License (MIT)
@@ -2961,7 +3016,7 @@ License: MIT
 
 Source: https://github.com/marijnh/w3c-keyname#readme
 
-Package checksum: not recorded
+Package checksum: sha512-dpojBhNsCNN7T82Tm7k26A6G9ML3NkhDsnw9n/eoxSRlVBB4CEtIQ/KTCLI2Fwf3ataSXRhYFkQi3SlnFwPvPQ==
 
 ```text
 Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
