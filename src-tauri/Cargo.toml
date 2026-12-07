@@ -18,7 +18,7 @@ tauri = { version = "2", features = [] }
 tauri-plugin-dialog = "2"
 tauri-plugin-window-state = "2"
 base64 = "0.22"
-notify = "=8.2.0"
+notify = "=9.0.0"
 open = "5.3"
 percent-encoding = "2.3"
 serde = { version = "1", features = ["derive"] }
