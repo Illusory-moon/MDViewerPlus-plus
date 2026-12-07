@@ -2,7 +2,7 @@
 //
 // Resolved through the `#edition` subpath import. Lite never references a
 // Full-only module, which is what physically keeps Mermaid, highlight.js,
-// js-yaml, and svg-pan-zoom out of Lite artifacts.
+// js-yaml, KaTeX, and svg-pan-zoom out of Lite artifacts.
 
 export const EDITION = 'lite';
 
@@ -11,6 +11,7 @@ export const CAPABILITIES = Object.freeze({
   label: 'Lite',
   previewHighlighter: 'prism',
   diagrams: false,
+  math: false,
   frontmatterCards: false,
 });
 
@@ -24,5 +25,9 @@ export async function loadFrontmatterRenderer() {
 }
 
 export async function loadDiagramRenderer() {
+  return null;
+}
+
+export async function loadMathRenderer() {
   return null;
 }

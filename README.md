@@ -1,3 +1,30 @@
+<!-- Unofficial build banner: keep this above the upstream README text. -->
+
+> ## Unofficial modified build
+>
+> This repository is an **unofficial modified build** of
+> [trsdn/mdviewerplus-windows](https://github.com/trsdn/mdviewerplus-windows)
+> v2.2.0, maintained by [@Illusory-moon](https://github.com/Illusory-moon).
+> It is **not affiliated with, endorsed by, or supported by the original
+> author**. Please do not report issues with this build upstream.
+>
+> Everything that differs from upstream:
+>
+> 1. **LaTeX math rendering** in the Full preview — `$…$` / `\(…\)` inline and
+>    `$$…$$` / `\[…\]` display math, rendered by KaTeX 0.19.1 with HTML+MathML
+>    output, validated by a dedicated MathML/SVG sanitizer profile. Lite is
+>    unchanged and does not bundle KaTeX.
+> 2. **Windows can be closed again** — the close request needs
+>    `core:window:allow-destroy`; without it the title-bar `[X]`, `Alt+F4` and
+>    `File > Quit` silently did nothing. This is upstream PR
+>    [#49](https://github.com/trsdn/mdviewerplus-windows/pull/49), not merged
+>    upstream at the time of writing.
+>
+> The upstream code is MIT licensed, copyright © 2026 Torsten Mahr; the full
+> license text is in [`LICENSE`](LICENSE). This modified build is released under
+> the same MIT license. Third-party licenses are listed in
+> [`docs/third-party-notices-full.md`](docs/third-party-notices-full.md).
+
 # MDViewer+ for Windows
 
 An offline Markdown viewer and editor for Windows 10/11, built with Tauri 2,

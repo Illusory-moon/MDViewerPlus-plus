@@ -11,6 +11,7 @@ export const CAPABILITIES = Object.freeze({
   label: 'Full',
   previewHighlighter: 'highlight.js',
   diagrams: true,
+  math: true,
   frontmatterCards: true,
 });
 
@@ -27,4 +28,9 @@ export async function loadFrontmatterRenderer() {
 export async function loadDiagramRenderer() {
   const module = await import('../full/mermaid-renderer.js');
   return module.diagramRenderer;
+}
+
+export async function loadMathRenderer() {
+  const module = await import('../full/katex-renderer.js');
+  return module.mathRenderer;
 }

@@ -1,11 +1,12 @@
 // The single sanitization boundary for everything that reaches the preview DOM.
 //
-// Two strictly separate policies are used:
+// Three strictly separate policies are used:
 //   * Markdown HTML — a narrow allowlist for marked() output.
 //   * Diagram SVG   — an SVG-only profile for Full-edition Mermaid output.
+//   * Formula       — a MathML profile plus layout spans for KaTeX output.
 //
-// The Markdown policy never gains SVG capabilities, and diagram SVG never
-// passes through the Markdown policy.
+// The Markdown policy never gains SVG, MathML, or style capabilities; diagram
+// SVG and formula markup never pass through the Markdown policy.
 
 import createDOMPurify from 'dompurify';
 
@@ -176,6 +177,39 @@ export function sanitizeMarkdownHtml(html) {
   const container = (fragment.ownerDocument || globalThis.document).createElement('div');
   container.appendChild(fragment);
   return container.innerHTML;
+}
+
+// Generated formula markup keeps its own policy: the MathML elements KaTeX emits
+// for accessibility and copy-paste, the spans it uses for layout, and the inline
+// SVG paths it draws stretchy radicals and delimiters with. Inline style is
+// unavoidable for vertical positioning, so KaTeX runs with `trust` disabled,
+// SVG capabilities stay on the diagram block-list, and every surviving style
+// attribute is re-checked by stripUnsafeCss.
+const MATH_ADDED_TAGS = Object.freeze(['span', 'div']);
+const MATH_ADDED_ATTRIBUTES = Object.freeze(['class', 'style', 'aria-hidden']);
+const MATH_FORBIDDEN_TAGS = Object.freeze([
+  'style', 'script', 'iframe', 'object', 'embed', 'annotation-xml', 'foreignObject',
+]);
+const MATH_FORBIDDEN_ATTRIBUTES = Object.freeze(['href', 'xlink:href', 'src', 'srcset', 'target']);
+
+/**
+ * Sanitize KaTeX output with the formula policy and return a fragment. Callers
+ * insert the fragment into an already-decorated container.
+ */
+export function sanitizeMathFragment(html) {
+  const fragment = purify().sanitize(String(html), {
+    USE_PROFILES: { mathMl: true, svg: true },
+    ADD_TAGS: [...MATH_ADDED_TAGS],
+    ADD_ATTR: [...MATH_ADDED_ATTRIBUTES],
+    FORBID_TAGS: [...MATH_FORBIDDEN_TAGS, ...SVG_FORBIDDEN_TAGS],
+    FORBID_ATTR: [...MATH_FORBIDDEN_ATTRIBUTES, ...SVG_FORBIDDEN_ATTRIBUTES],
+    ALLOW_DATA_ATTR: false,
+    ALLOW_ARIA_ATTR: true,
+    ALLOW_UNKNOWN_PROTOCOLS: false,
+    RETURN_DOM_FRAGMENT: true,
+  });
+
+  return stripUnsafeCss(fragment);
 }
 
 /**

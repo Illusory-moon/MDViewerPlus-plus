@@ -461,6 +461,42 @@
   border-left: 3px solid var(--theme-horizontal-rule);
 }
 
+/* LaTeX formulas (Full edition). The raw TeX stays inside the container until
+   KaTeX has replaced it, so the pending, rendered, and failed states share one
+   box and a formula is never invisible. */
+.math-block {
+  margin: 0 0 16px;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.math-block[data-math-state='pending'],
+.math-block[data-math-state='error'] {
+  padding: 8px;
+  font-family: "SF Mono", SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+  font-size: 0.9em;
+  color: var(--theme-blockquote-foreground);
+  white-space: pre-wrap;
+  border-left: 3px solid var(--theme-horizontal-rule);
+}
+
+.math-inline {
+  padding: 0 1px;
+}
+
+.math-block[data-math-state='error'],
+.math-inline[data-math-state='error'] {
+  color: #c62828;
+}
+
+/* KaTeX centers display math with its own margin; keep wide formulas scrollable. */
+.katex-display {
+  margin: 0 0 16px;
+  padding: 2px 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
 @media print {
   #preview-content {
     padding: 0;
@@ -487,5 +523,10 @@
 
   .preview-image {
     cursor: default;
+  }
+
+  .math-block,
+  .katex-display {
+    break-inside: avoid;
   }
 }

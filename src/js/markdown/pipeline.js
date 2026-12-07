@@ -17,6 +17,7 @@ import {
   CAPABILITIES,
   loadDiagramRenderer,
   loadFrontmatterRenderer,
+  loadMathRenderer,
   loadPreviewHighlighter,
 } from '#edition';
 import { sanitizeMarkdownFragment } from '../security/sanitizer.js';
@@ -28,6 +29,7 @@ import { decorateFootnotes } from './footnotes.js';
 import { decorateHeadings, extractSourceHeadings } from './headings.js';
 import { decorateImages, resolveImages } from './images.js';
 import { splitFrontmatter } from './frontmatter.js';
+import { createMathExtension, decorateMath, getMathSource } from './math.js';
 import { decorateTaskLists } from './task-lists.js';
 
 const RENDER_DEBOUNCE_MS = 60;
@@ -44,6 +46,7 @@ let asyncWork = new Set();
 let highlighterPromise = null;
 let diagramRendererPromise = null;
 let frontmatterRendererPromise = null;
+let mathRendererPromise = null;
 let removeCodeBlockControls = null;
 let hooks = {
   openInternalLink: async () => false,
@@ -60,6 +63,7 @@ export function initPreview(providedHooks = {}) {
 
   marked.setOptions({ gfm: true, breaks: true });
   marked.use(markedFootnote({ description: 'Footnotes' }));
+  if (CAPABILITIES.math) marked.use(createMathExtension());
 
   removeCodeBlockControls = attachCodeBlockControls(previewElement, { copyText });
   previewElement.addEventListener('click', handlePreviewClick);
@@ -139,6 +143,7 @@ function render(markdown) {
     sourceBlocks,
   });
   const pendingImages = decorateImages(fragment);
+  const pendingMath = decorateMath(fragment);
 
   previewElement.replaceChildren(fragment);
   hooks.onOutlineChange(headings);
@@ -167,7 +172,17 @@ function render(markdown) {
     track(renderDiagrams(diagrams, isCurrent).catch(() => undefined));
   }
 
-  return { generation: currentGeneration, headings, blocks: blocks.length, diagrams: diagrams.length };
+  if (pendingMath.length > 0) {
+    track(renderMath(pendingMath, isCurrent).catch(() => undefined));
+  }
+
+  return {
+    generation: currentGeneration,
+    headings,
+    blocks: blocks.length,
+    diagrams: diagrams.length,
+    math: pendingMath.length,
+  };
 }
 
 async function highlightBlocks(blocks, isCurrent, { force = false } = {}) {
@@ -205,6 +220,13 @@ async function renderDiagrams(containers, isCurrent, options = {}) {
   const renderer = await diagramRendererPromise;
   if (!renderer || !isCurrent()) return;
   await renderer.render(containers, { isCurrent, getSource: getBlockSource, ...options });
+}
+
+async function renderMath(containers, isCurrent) {
+  if (!mathRendererPromise) mathRendererPromise = loadMathRenderer();
+  const renderer = await mathRendererPromise;
+  if (!renderer || !isCurrent()) return;
+  await renderer.render(containers, { isCurrent, getSource: getMathSource });
 }
 
 function handlePreviewClick(event) {

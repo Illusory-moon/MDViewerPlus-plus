@@ -1,5 +1,24 @@
 # Changelog
 
+> This changelog covers the unofficial modified build maintained by
+> [@Illusory-moon](https://github.com/Illusory-moon). Entries below 2.2.0 belong
+> to the upstream project; upstream releases are not retagged here.
+
+## Unreleased
+
+- Added LaTeX math rendering to the Full preview. `$…$` and `\(…\)` render
+  inline, `$$…$$` and `\[…\]` render as display math, and a dollar sign that
+  hugs whitespace or precedes a digit stays literal text so prices are safe.
+  Formulas are rendered by KaTeX 0.19.1 with HTML+MathML output and are
+  validated by a dedicated MathML/SVG sanitizer profile, which keeps the strict
+  Markdown policy unchanged. Lite does not bundle KaTeX.
+- Fixed windows refusing to close from the title bar, Alt+F4, File > Quit, or
+  any other close request. `@tauri-apps/api` closes the window through
+  `Window.destroy()` once the close handler returns without preventing the
+  default, and the capability set never granted `core:window:allow-destroy`, so
+  that IPC was rejected and the rejection was lost inside the event listener.
+  The window stayed open with no error shown.
+
 ## 2.2.0
 
 - Added drag and drop: dropping a Markdown file opens it, dropping a folder
